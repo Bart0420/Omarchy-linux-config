@@ -1,0 +1,1 @@
+# Omarchy-linux-config
